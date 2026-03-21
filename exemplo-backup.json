@@ -1,0 +1,72 @@
+{
+  "config": {
+    "filamentPrice": 120.00,
+    "filamentWeight": 1000,
+    "energyCost": 0.85,
+    "powerConsumption": 300,
+    "hourlyRate": 25.00
+  },
+  "history": [
+    {
+      "id": 1704300000000,
+      "name": "Vaso Low Poly",
+      "date": "03/01/2024",
+      "details": {
+        "filamentPrice": 120.00,
+        "filamentWeight": 1000,
+        "printWeight": 50,
+        "powerConsumption": 300,
+        "energyCost": 0.85,
+        "printTimeHours": 5,
+        "printTimeMinutes": 30,
+        "postProcessingTime": 15,
+        "hourlyRate": 25.00,
+        "failureMargin": 10,
+        "machineDepreciation": 2.00,
+        "otherCosts": 0.00,
+        "profitMargin": 50
+      },
+      "results": {
+        "materialCost": 6.00,
+        "energyCost": 1.275,
+        "laborCost": 6.25,
+        "failureCost": 1.5525,
+        "totalCost": 17.0775,
+        "profitAmount": 8.5375,
+        "finalPrice": 25.615
+      }
+    },
+    {
+      "id": 1704310000000,
+      "name": "Suporte para Celular",
+      "date": "03/01/2024",
+      "details": {
+        "filamentPrice": 120.00,
+        "filamentWeight": 1000,
+        "printWeight": 75,
+        "powerConsumption": 300,
+        "energyCost": 0.85,
+        "printTimeHours": 8,
+        "printTimeMinutes": 45,
+        "postProcessingTime": 20,
+        "hourlyRate": 25.00,
+        "failureMargin": 10,
+        "machineDepreciation": 2.00,
+        "otherCosts": 1.50,
+        "profitMargin": 60
+      },
+      "results": {
+        "materialCost": 9.00,
+        "energyCost": 2.26875,
+        "laborCost": 8.333333333333334,
+        "failureCost": 2.2602083333333335,
+        "totalCost": 23.852291666666668,
+        "profitAmount": 14.311375,
+        "finalPrice": 38.16366666666667
+      }
+    }
+  ],
+  "darkMode": false,
+  "exportDate": "2024-01-03T12:00:00.000Z",
+  "version": "1.0"
+}
